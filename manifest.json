@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "Screen Recorder Pro",
+  "version": "1.0.0",
+  "description": "Record your screen, browser tabs and windows in high quality with audio.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Screen Recorder Pro",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

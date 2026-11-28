@@ -1,0 +1,103 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 360px;
+    background: #f5f6fa;
+    color: #202124;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 22px;
+}
+
+header {
+    margin-bottom: 24px;
+}
+
+header h1 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+header p {
+    font-size: 13px;
+    color: #70757a;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.field select {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    background: white;
+    color: #202124;
+    font-size: 13px;
+    outline: none;
+}
+
+.field select:focus {
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    height: 44px;
+    margin-top: 23px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#message {
+    min-height: 18px;
+    margin-top: 10px;
+    color: #b42318;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+    color: #858585;
+    text-align: center;
+    font-size: 11px;
+}

@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen Recorder Pro</title>
+    <link rel="stylesheet" href="recorder.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Screen Recorder Pro</h1>
+            <p>Record your screen in high quality</p>
+        </header>
+
+        <section class="recording-panel">
+
+            <div class="status-row">
+                <span id="status">Ready to record</span>
+                <span id="timer">00:00:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="primary">
+                    Start Recording
+                </button>
+
+                <button id="pauseBtn" disabled>
+                    Pause
+                </button>
+
+                <button id="resumeBtn" disabled>
+                    Resume
+                </button>
+
+                <button id="stopBtn" class="stop" disabled>
+                    Stop Recording
+                </button>
+            </div>
+
+            <p id="errorMessage" role="alert"></p>
+
+        </section>
+
+        <section class="preview-section">
+
+            <h2>Recording Preview</h2>
+
+            <video id="preview" controls playsinline></video>
+
+            <div class="download-section">
+                <button id="downloadBtn" disabled>
+                    Download Recording
+                </button>
+            </div>
+
+            <p id="fileInfo"></p>
+
+        </section>
+
+        <footer>
+            Screen Recorder Pro · Version 1.0
+        </footer>
+
+    </main>
+
+    <script src="recorder.js"></script>
+</body>
+</html>
